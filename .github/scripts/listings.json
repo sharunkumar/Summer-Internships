@@ -1,168 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Zscaler",
-        "id": "e8640409-5d58-42d8-85dc-c690bee4195f",
-        "title": "Marketing Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775197441,
-        "date_posted": 1775197049,
-        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5098819007",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Zscaler",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Leidos",
-        "id": "cff66d97-15ea-4059-ad7d-2e44518b8595",
-        "title": "Data Integration Development Intern",
-        "active": false,
-        "terms": [
-            "Spring 2026"
-        ],
-        "date_updated": 1775227217,
-        "date_posted": 1775225476,
-        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Data-Integration-Development-Intern_R-00179956-1",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Leidos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Interdigital",
-        "id": "769cd552-cfd3-4f19-be8c-43ed9f454f5d",
-        "title": "Generative AI Implementation Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775226421,
-        "date_posted": 1775225283,
-        "url": "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Conshohocken-PA/Generative-AI-Implementation-Intern_REQ26-1093",
-        "locations": [
-            "Conshohocken, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Interdigital",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Onto Innovation",
-        "id": "f2a2ded2-d68e-48f3-93f7-97c6a629d121",
-        "title": "Optical Systems Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775226677,
-        "date_posted": 1775225249,
-        "url": "https://onto.wd1.myworkdayjobs.com/onto_careers/job/Milpitas-CA/Optical-Systems-Engineer-Internship_R-5704",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Onto-Innovation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Atos",
-        "id": "43582307-c893-42b4-b42d-a3c849db7ab8",
-        "title": "Apprentice D&AI Resource",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1775226421,
-        "date_posted": 1775225214,
-        "url": "https://jobs.atos.net/job/London-Apprentice-D&AI-Resource/1380728533/?ats=successfactors",
-        "locations": [
-            "Birmingham, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Atos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Onto Innovation",
-        "id": "42eb9ca4-e623-450e-aa88-5198ab970eef",
-        "title": "Applications Systems Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775226664,
-        "date_posted": 1775225249,
-        "url": "https://onto.wd1.myworkdayjobs.com/onto_careers/job/Milpitas-CA/Applications-Systems-Engineer-Internship_R-5705",
-        "locations": [
-            "Milpitas, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Onto-Innovation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Salesforce",
-        "id": "1aa662ef-b4e7-4286-9f3a-dfd9f9055bef",
-        "title": "Intern-Tableau Research",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775226711,
-        "date_posted": 1775225133,
-        "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2026-Intern--Tableau-Research_JR316308-1",
-        "locations": [
-            "Palo Alto, CA",
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Salesforce",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Amentum",
         "id": "8b293154-3664-4494-868b-785a9d0645df",
@@ -315501,7 +315339,7 @@
         "company_name": "Alliaxis",
         "id": "bd9058ee-980b-490d-9910-f4d7f92372ed",
         "title": "Manufacturing Excellence Co-op Student",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -325551,7 +325389,7 @@
         "company_name": "Zillow",
         "id": "6244dbb0-e314-486b-b2c6-143c829bd211",
         "title": "Software Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -350724,7 +350562,7 @@
         "company_name": "GM financial",
         "id": "cb472a4d-abf7-424b-8a9b-bb782e1f01c8",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -355312,7 +355150,7 @@
         "company_name": "General Motors",
         "id": "203557a8-5675-4c1a-b21c-82306b96d11f",
         "title": "Research and Development Intern - Vehicle Health Management",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -389773,7 +389611,7 @@
         "company_name": "IPEX",
         "id": "44e4939c-ec3e-41da-9010-55ab672fc672",
         "title": "Manufacturing Excellence Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -407385,7 +407223,7 @@
         "company_name": "Zebra Technologies",
         "id": "043e1238-ba2a-410a-8bcb-baa0657e8cf4",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409111,7 +408949,7 @@
         "company_name": "T-Mobile",
         "id": "609fde11-6095-45a4-902f-79ecf7cee43f",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409135,7 +408973,7 @@
         "company_name": "T-Mobile",
         "id": "4e073760-48f3-439e-ba80-07bb70e5b6de",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411844,7 +411682,7 @@
         "company_name": "Northrop Grumman",
         "id": "f3ce032f-3da7-469e-99e8-99c6b50ddb73",
         "title": "Artificial Intelligence/Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414112,7 +413950,7 @@
         "company_name": "Philips",
         "id": "7e8f0983-907b-4479-bc81-0ca013d30bcd",
         "title": "Marketing Operations Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414301,7 +414139,7 @@
         "company_name": "Bank of Montreal",
         "id": "7fe913ae-a03d-465d-bb0d-53351103d575",
         "title": "Software Engineer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
