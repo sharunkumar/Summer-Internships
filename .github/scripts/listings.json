@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Nutanix",
-        "id": "a21bc663-d021-4a02-9d89-34b384c25c5d",
-        "title": "Software Engineering Intern - Python - SDN",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777010949,
-        "date_posted": 1777010891,
-        "url": "https://jobs.jobvite.com/nutanix/job/oFskyfwJ?nl=1&nl=1&fr=false",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Nutanix",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Stifel",
         "id": "22115bc7-24f2-41c3-bde2-365c65e14eb0",
@@ -1389,29 +1366,6 @@
             "Solihull, UK"
         ],
         "company_url": "https://simplify.jobs/c/Air-Liquide",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Anthropic",
-        "id": "e017280c-734c-4023-945e-28d06b72676c",
-        "title": "Anthropic Fellows Program Intern - Economics",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1777269342,
-        "date_posted": 1777010708,
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
-        "locations": [
-            "London, UK",
-            "SF",
-            "Ontario, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Anthropic",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
@@ -35484,7 +35438,7 @@
         "company_name": "NewsBreak",
         "id": "ee5e38e3-bc10-4546-b6de-d39065ac25f1",
         "title": "Research Intern - Agent Reinforcement Learning Training",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -224275,7 +224229,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -319539,7 +319493,7 @@
         "company_name": "Garda Capital Partners",
         "id": "1099db4b-84db-44c0-abbd-4f3675aaf6e0",
         "title": "Software Engineer Intern - C#",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -359071,7 +359025,7 @@
         "company_name": "Atalanta",
         "id": "d351a269-c79d-416c-8fab-f91ef363ddee",
         "title": "Forward Deployed Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -363362,7 +363316,7 @@
         "company_name": "Microsoft",
         "id": "1f1efbc4-df6d-40b0-b90d-8831e116d0ca",
         "title": "Research Intern - Machine Learning for Biology and Healthcare",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -368918,7 +368872,7 @@
         "company_name": "Calamos Investments",
         "id": "eb5a0fb6-8e03-4923-bdf3-46ea4a7a17ae",
         "title": "Information Technology Research Development Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -369014,7 +368968,7 @@
         "company_name": "Calamos Investments",
         "id": "84967d4b-ab14-49cd-85fd-8c8673edc612",
         "title": "IT Architecture & Sales Systems Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -375169,7 +375123,7 @@
         "company_name": "SambaNova Systems",
         "id": "22cb20f7-3ffa-407e-b57b-85ff52fd59b5",
         "title": "DFT Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -375273,7 +375227,7 @@
         "company_name": "SambaNova Systems",
         "id": "649d2c8c-a463-47e4-a52b-2245098c3b47",
         "title": "Physical Design Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -410402,7 +410356,7 @@
         "company_name": "University of Ottawa",
         "id": "d4365211-e1bf-4ff2-8a35-2895e03daa45",
         "title": "Assistant Intern - Au d\u00e9veloppement d'outils p\u00e9dagogiques interactifs et d'IA",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -410805,7 +410759,7 @@
         "company_name": "Asana",
         "id": "13b25bb9-c043-488d-bf92-dee6acd1ef7a",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -416590,7 +416544,7 @@
         "company_name": "WSP",
         "id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -416770,7 +416724,7 @@
         "company_name": "Infleqtion",
         "id": "2d5d2857-38b6-4593-a92d-e5aca87eac88",
         "title": "Embedded Systems Intern - Distributed Online Decoders",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416844,7 +416798,7 @@
         "company_name": "Infleqtion",
         "id": "3110c179-5239-40a6-a1e8-ba315e63e819",
         "title": "QGG Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416865,7 +416819,7 @@
         "company_name": "Infleqtion",
         "id": "0b8e2309-9c13-43ee-a9b6-83e5e78b800e",
         "title": "Quantum Physicist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420206,7 +420160,7 @@
         "company_name": "Intel",
         "id": "dc6fd4a9-f8d7-461e-9eb6-6b49fe1ec187",
         "title": "High Speed Serdes Post-Silicon Validation PEY Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -421116,7 +421070,7 @@
         "company_name": "TerraPower",
         "id": "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
         "title": "AI Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -423643,7 +423597,7 @@
         "company_name": "Intel",
         "id": "fe13ac52-d8a3-4789-b368-16f276c11269",
         "title": "High Speed SerDes Logic Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -427924,7 +427878,7 @@
         "company_name": "Cisco",
         "id": "05e075e7-e84c-49bb-8e54-71628fe366b4",
         "title": "Software Engineer Full Stack / Backend 1 Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428692,7 +428646,7 @@
         "company_name": "Cisco",
         "id": "424007a8-1e92-408d-be25-6e8e99672fb8",
         "title": "Software Engineer Full Stack / Backend 1 Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
