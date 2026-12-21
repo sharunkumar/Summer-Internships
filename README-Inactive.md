@@ -6924,6 +6924,13 @@
 <td>3mo</td>
 </tr>
 <tr>
+<td><strong><a href="https://simplify.jobs/c/ManTech?utm_source=GHList&utm_medium=company">ManTech</a></strong></td>
+<td>Computer Network Operations Developer Intern</td>
+<td><details><summary><strong>4 locations</strong></summary>Aurora, CO<br>San Antonio, TX<br>Hanover, MD<br>Herndon, VA</details></td>
+<td>🔒</td>
+<td>3mo</td>
+</tr>
+<tr>
 <td><strong><a href="https://simplify.jobs/c/Persona?utm_source=GHList&utm_medium=company">Persona</a></strong></td>
 <td>Software Engineer Intern</td>
 <td>SF</td>
@@ -7534,13 +7541,6 @@
 </tr>
 <tr>
 <td>↳</td>
-<td>Software Engineer Intern - Android - Summer 2027</td>
-<td>Menlo Park, CA<br>NYC</td>
-<td>🔒</td>
-<td>3mo</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>Software Engineer Intern - Backend</td>
 <td>Menlo Park, CA<br>NYC<br>Bellevue, WA</td>
 <td>🔒</td>
@@ -7549,6 +7549,13 @@
 <tr>
 <td>↳</td>
 <td>Software Engineer Intern - Web</td>
+<td>Menlo Park, CA<br>NYC</td>
+<td>🔒</td>
+<td>3mo</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Software Engineer Intern - Android - Summer 2027</td>
 <td>Menlo Park, CA<br>NYC</td>
 <td>🔒</td>
 <td>3mo</td>
@@ -15754,20 +15761,6 @@
 <td><strong><a href="https://simplify.jobs/c/Workday?utm_source=GHList&utm_medium=company">Workday</a></strong></td>
 <td>Data Scientist Intern</td>
 <td>Pleasanton, CA</td>
-<td>🔒</td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong><a href="https://simplify.jobs/c/Rockwell-Automation?utm_source=GHList&utm_medium=company">Rockwell Automation</a></strong></td>
-<td>Robotics Research Co-op - Physical AI</td>
-<td>Waterloo, ON, Canada</td>
-<td>🔒</td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
-<td>Robotics Research Co-op - Physical AI</td>
-<td>Waterloo, ON, Canada</td>
 <td>🔒</td>
 <td>7d</td>
 </tr>
