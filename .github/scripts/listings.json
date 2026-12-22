@@ -85151,7 +85151,7 @@
         "company_name": "Savannah River National Laboratory",
         "id": "b71d71f5-3279-48fe-9484-0e2755e9f21b",
         "title": "Software Developer Undergraduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -131734,7 +131734,7 @@
         "company_name": "Tencent",
         "id": "275b40b6-35f1-4ef6-9c1b-741a35b72c1f",
         "title": "Multimodal Algorithm Researcher Intern - Omni-Modal",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -165961,7 +165961,7 @@
         "company_name": "Sun Life",
         "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -281031,7 +281031,7 @@
         "company_name": "Electronic Arts",
         "id": "e77870f3-55c7-4d18-8364-57029d5adc18",
         "title": "Software Engineer Tools Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -281123,7 +281123,7 @@
         "company_name": "Hilb Group",
         "id": "59893888-211a-4a3c-9b02-8095e93f2051",
         "title": "Benefits Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -348556,7 +348556,7 @@
         "company_name": "MSA Safety",
         "id": "85631f1b-1a7f-4670-845b-9834b9116159",
         "title": "Electrical Engineering Technology Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -362072,7 +362072,7 @@
         "company_name": "MSA Safety",
         "id": "6b257bab-c647-4853-8aa3-4ad9634b67fc",
         "title": "Electrical Engineering Intern/Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -379187,7 +379187,7 @@
         "company_name": "Regeneron Pharmaceuticals",
         "id": "59d16e1b-0972-44ba-b163-be8ba9fa1d6a",
         "title": "Workplace Strategy & Planning Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410178,7 +410178,7 @@
         "company_name": "Tencent",
         "id": "5d7f71ac-5019-4377-9a96-d95b20a6befe",
         "title": "Multimodal Algorithm Researcher Intern - Omni-Modal",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411330,7 +411330,7 @@
         "company_name": "Baxter International",
         "id": "2e53c2f5-077e-4720-b968-8f23c9087076",
         "title": "R&D Software Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411650,7 +411650,7 @@
         "company_name": "T-Mobile",
         "id": "d5c81d8b-c787-44ed-a284-c277e61a29ab",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411671,7 +411671,7 @@
         "company_name": "T-Mobile",
         "id": "94a953c3-a4e1-41c6-99fa-9281fa6b932f",
         "title": "AI Engineering Intern - IntentCX AI Agents Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413503,7 +413503,7 @@
         "company_name": "Baxter International",
         "id": "35a690dd-9ebe-4e5f-9d90-01d57d7d17fd",
         "title": "Commercial Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -413549,7 +413549,7 @@
         "company_name": "Baxter International",
         "id": "178a3b4d-e1d7-4571-b5cf-b63d747d8150",
         "title": "Software Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -422773,7 +422773,7 @@
         "company_name": "RTX",
         "id": "a026ff30-a5ad-47ea-af68-2534019944e3",
         "title": "Networking and Machine Learning Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -423702,7 +423702,7 @@
         "company_name": "Prophet",
         "id": "cdceba50-89bc-49e7-a733-0b49d10964ba",
         "title": "Software Engineer Intern - AI Foundry & Digital Growth",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -431122,6 +431122,76 @@
             "San Mateo, CA"
         ],
         "company_url": "https://simplify.jobs/c/Verkada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "2236a46e-85d3-4e14-9858-a09c48d22a69",
+        "title": "Research Intern - High-Voltage Conditioning & Testing",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797932881,
+        "date_posted": 1796083200,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Element Biosciences",
+        "id": "c25d28e1-efc5-48f1-a32a-2301221e190c",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797935762,
+        "date_posted": 1797602279,
+        "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ElementBiosciences",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wawa",
+        "id": "924f239e-146a-437f-9fcc-d80a84a03c7e",
+        "title": "Business Insights and Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797941355,
+        "date_posted": 1795826809,
+        "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357",
+        "locations": [
+            "Media, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Wawa",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
