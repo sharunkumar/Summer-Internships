@@ -2,190 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "76de1d57-7c93-4833-89f9-17604295e2f3",
-        "title": "Software Engineer \u2013 Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356541,
-        "date_posted": 1777356386,
-        "url": "https://careers-gdms.icims.com/jobs/72240/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Fort Wayne, IN"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "445a828a-9a5b-4684-b60b-26f94095ef39",
-        "title": "Intern Engineer \u2013 Co-Op",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356541,
-        "date_posted": 1777356386,
-        "url": "https://careers-gdms.icims.com/jobs/72243/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Colorado Springs, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "23dfd13f-ecf3-41ea-b250-b3321a94cc0d",
-        "title": "Engineer Co-op Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356645,
-        "date_posted": 1777356386,
-        "url": "https://careers-gdms.icims.com/jobs/72242/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Colorado Springs, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Becton Dickinson",
-        "id": "0718fecc-0b61-46aa-a33c-44fa02cce82a",
-        "title": "Business Data Analytics Intern - Channel Coverage",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356740,
-        "date_posted": 1777356420,
-        "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-MD---Sparks---7-Loveton-Circle/Business-Data-Analytics-Intern--Channel-Coverage_R-544035",
-        "locations": [
-            "New Mexico",
-            "Washington",
-            "Kansas",
-            "Pennsylvania",
-            "North Dakota",
-            "Oregon",
-            "Delaware",
-            "Iowa",
-            "California",
-            "Washington, DC",
-            "Vermont",
-            "Wyoming",
-            "Texas",
-            "Montana",
-            "Jackson Township, NJ",
-            "Sparks, MD",
-            "Florida",
-            "Waterbury, CT",
-            "Nevada",
-            "South Carolina",
-            "South Dakota",
-            "Georgia",
-            "Concord, NH",
-            "Mississippi",
-            "Tennessee",
-            "Virginia",
-            "Arkansas",
-            "Minnesota",
-            "Colorado",
-            "Nebraska",
-            "Rhode Island",
-            "Utah",
-            "Hawaii, United States",
-            "Kentucky",
-            "West Virginia",
-            "NYC",
-            "Maryland",
-            "Wisconsin",
-            "Maine",
-            "Massachusetts",
-            "North Carolina",
-            "Oklahoma",
-            "Missouri",
-            "Ohio",
-            "Indiana",
-            "Louisiana",
-            "Alaska",
-            "Michigan",
-            "Illinois",
-            "Idaho"
-        ],
-        "company_url": "https://simplify.jobs/c/Becton-Dickinson",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "MBA"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Sieve",
-        "id": "fe2090ae-0404-47d2-89f2-e46316098fcd",
-        "title": "Software Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777367161,
-        "date_posted": 1777367033,
-        "url": "https://jobs.ashbyhq.com/sieve/b319e35e-2455-4c63-ae3d-721bc7dbffc9/application",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Sieve",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Sieve",
-        "id": "2d7d81b9-60a2-461e-bc8b-a1e8d00a3b0e",
-        "title": "Applied Research Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777367161,
-        "date_posted": 1777367032,
-        "url": "https://jobs.ashbyhq.com/sieve/2298668b-f218-435a-a497-de4fc11c5ac6/application",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Sieve",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Capital One",
         "id": "4dc3622a-7241-40a6-ae0f-a0393f5490c4",
         "title": "Backend Software Engineer Intern - Team Customer Acquisitions",
@@ -294938,7 +294754,7 @@
         "company_name": "Amazon",
         "id": "8878ddd1-1e49-42ed-bfb2-82a00cd15970",
         "title": "ASIC Engineer Early Career Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -295366,7 +295182,7 @@
         "company_name": "Amazon",
         "id": "4c1e849b-6ed3-4fc8-a84b-1f9dd177b17a",
         "title": "Associate Delivery Consultant Intern - AWS Professional Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -354289,7 +354105,7 @@
         "company_name": "Shield AI",
         "id": "dcad63ca-676a-4159-a102-8c42f2d872c5",
         "title": "Engineer 1 New Grad - Software",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -363939,7 +363755,7 @@
         "company_name": "Shield AI",
         "id": "ebfeb2eb-8fcc-4883-8688-30e1f57055e0",
         "title": "Operational Analysis Intern - Operational Analysis",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -363988,7 +363804,7 @@
         "company_name": "Amazon",
         "id": "6c7a89cf-644c-4f35-aa42-f275bd7c31a7",
         "title": "Design Technologist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -378183,7 +377999,7 @@
         "company_name": "RTX",
         "id": "8e244c2a-10fd-404a-89ce-22136a00bce1",
         "title": "Systems Engineer Co-op - Summer/Fall 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -381498,7 +381314,7 @@
         "company_name": "Amazon",
         "id": "5d7a36c9-6915-469a-9e0d-5d9f20713b84",
         "title": "Software Developer Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -386599,7 +386415,7 @@
         "company_name": "Moog",
         "id": "8893717c-3cd0-4364-9d25-c81f93e53561",
         "title": "Computer Science Intern - Data Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -401018,7 +400834,7 @@
         "company_name": "Westinghouse Electric Company",
         "id": "fd81afc7-2e8c-4ba3-bee3-64de0a2f57ba",
         "title": "Summer Intern - Reporting & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404956,7 +404772,7 @@
         "company_name": "Genentech",
         "id": "e220c5ce-e541-4205-b86d-413ac66c5f3a",
         "title": "Agentic AI Intern - AI for Drug Discovery",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416917,7 +416733,7 @@
         "company_name": "Synopsys",
         "id": "93be7dbd-8e23-4a31-9929-c0e21ad1e52d",
         "title": "AI Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417850,7 +417666,7 @@
         "company_name": "NetraDyne",
         "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
         "title": "AI Research & Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -421149,7 +420965,7 @@
         "company_name": "Synopsys",
         "id": "204cb0ef-b094-4626-9947-3073769eb116",
         "title": "Simulation and Analysis Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421867,7 +421683,7 @@
         "company_name": "Vanderlande Industries",
         "id": "a32b719e-b507-4ecd-a63c-bf1fe1fb9826",
         "title": "Controls Support Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -423016,7 +422832,7 @@
         "company_name": "City of Philadelphia",
         "id": "97adb757-c9f9-4355-b1c3-3b6c0ec35092",
         "title": "Mixed Income Housing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -431123,7 +430939,7 @@
         "company_name": "Accenture",
         "id": "b7cd143c-9ae1-402e-9747-1158b475d3c2",
         "title": "Technology Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -432760,6 +432576,178 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Shield AI",
+        "id": "0c74a352-4296-467a-9bcb-81c9ed7c8465",
+        "title": "Software Integration Engineer 1 New Grad - Software Integration",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798103730,
+        "date_posted": 1796628357,
+        "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Shield AI",
+        "id": "3896a5d8-3c0f-4f45-a540-98509898a240",
+        "title": "X-BAT Engineering Avionics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798105004,
+        "date_posted": 1795564800,
+        "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Shield AI",
+        "id": "6dd71018-be4f-4b4b-9a70-73db28cf8ee9",
+        "title": "Summer Intern - Human Machine Teaming",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798106643,
+        "date_posted": 1795132800,
+        "url": "https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "9854fe47-0376-4bed-8cf6-95291828f38f",
+        "title": "Quantum Science Intern - Masters, Quantum Technologies team",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798107697,
+        "date_posted": 1794008653,
+        "url": "https://amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team",
+        "locations": [
+            "Boston, MA",
+            "SF",
+            "Pasadena, CA",
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cummins",
+        "id": "343283d1-a695-442e-a975-9cfbf0c12604",
+        "title": "Electronic Systems Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798111123,
+        "date_posted": 1798111023,
+        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383",
+        "locations": [
+            "Columbus, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Cummins",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Guardant Health",
+        "id": "e760204c-700f-47b2-8867-0c37fd5b547a",
+        "title": "Performance Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798113244,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Guardant Health",
+        "id": "91d8e1a3-efb7-4784-b487-e2a495a99284",
+        "title": "Software AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798111982,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
