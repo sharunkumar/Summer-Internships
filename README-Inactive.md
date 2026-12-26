@@ -9794,7 +9794,7 @@
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong><a href="https://simplify.jobs/c/National-Information-Solutions-Cooperative-NISC?utm_source=GHList&utm_medium=company">National Information Solutions Cooperative</a></strong></td>
+<td>↳</td>
 <td>Software Development Intern</td>
 <td>Mandan, ND</td>
 <td>🔒</td>
@@ -16177,13 +16177,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><strong><a href="https://simplify.jobs/c/Type-One-Energy?utm_source=GHList&utm_medium=company">Type One Energy</a></strong></td>
-<td>Computational Physicist Intern</td>
-<td>Vancouver, BC, Canada</td>
-<td>🔒</td>
-<td>1d</td>
-</tr>
 <tr>
 <td><strong><a href="https://simplify.jobs/c/United-Educators?utm_source=GHList&utm_medium=company">United Educators</a></strong></td>
 <td>Data Engineer Intern</td>
@@ -26559,7 +26552,7 @@
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong><a href="https://simplify.jobs/c/National-Information-Solutions-Cooperative-NISC?utm_source=GHList&utm_medium=company">National Information Solutions Cooperative</a></strong></td>
+<td>↳</td>
 <td>Data Engineer Intern</td>
 <td>Lake St Louis, MO<br>Mandan, ND<br>Cedar Rapids, IA</td>
 <td>🔒</td>
@@ -33863,6 +33856,13 @@
 <td><strong><a href="https://simplify.jobs/c/Spectrum-Control?utm_source=GHList&utm_medium=company">Spectrum Control</a></strong></td>
 <td>Engineering Co-op</td>
 <td>Philadelphia, PA</td>
+<td>🔒</td>
+<td>1mo</td>
+</tr>
+<tr>
+<td><strong><a href="https://simplify.jobs/c/Moog?utm_source=GHList&utm_medium=company">Moog</a></strong></td>
+<td>Electrical Engineering Intern</td>
+<td>Torrance, CA</td>
 <td>🔒</td>
 <td>1mo</td>
 </tr>
