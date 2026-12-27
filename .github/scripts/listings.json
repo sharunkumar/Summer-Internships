@@ -1,167 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "RTX",
-        "id": "cd385d8f-6fdb-4050-a460-6ee6b6f2ecb8",
-        "title": "Data Science Intern - Data Science",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777616002,
-        "date_posted": 1777615685,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage---Automne-2026---Science-des-donnes---Internship---Fall-2026---Data-Science_01841595",
-        "locations": [
-            "Longueuil, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "City of Charlotte",
-        "id": "c40f3fd2-137a-49ab-b53c-3c8c87dfbe54",
-        "title": "GIS Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777615763,
-        "date_posted": 1777615587,
-        "url": "https://charlottenc.wd12.myworkdayjobs.com/citgov/job/CLTW-Brookshire/GIS-Intern_JR103779",
-        "locations": [
-            "Charlotte, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/City-Of-Charlotte",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Lumentum",
-        "id": "5ab3907b-1d94-43bf-a19d-131262db3e60",
-        "title": "Embedded Software Engineer Co-op",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777615658,
-        "date_posted": 1777615311,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Embedded-Software-Engineer--Co-op-student-_2026455",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Lumentum",
-        "id": "4bd9a6ac-0f18-41dc-aeca-a71407f40f60",
-        "title": "Optical Verification Engineer Co-op/Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777615399,
-        "date_posted": 1777615311,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Verification-Engineer-Co-op-Intern_2026531",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Lumentum",
-        "id": "fd34ae86-8fe2-4a53-b94d-478cb5ff3f4c",
-        "title": "Calibration and Test Software Engineer Co-op",
-        "active": false,
-        "terms": [
-            "Fall 2025"
-        ],
-        "date_updated": 1777615477,
-        "date_posted": 1777615304,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Calibration-and-Test-Software-Engineer--Co-op-Student-_2026523",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Lumentum",
-        "id": "2c3c55c5-9c0c-46fc-b916-789c7263e4a1",
-        "title": "Optical Verification Engineer Co-op/Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026",
-            "Winter 2027",
-            "Spring 2027",
-            "Summer 2027"
-        ],
-        "date_updated": 1777615399,
-        "date_posted": 1777615309,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Verification-Engineer-Co-op-Intern_2026530",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "date_updated": 1779698795,
-        "sponsorship": "Offers Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://www.tesla.com/careers/search/job/internship-software-engineering-people-systems-fall-2026-269198",
-        "company_name": "Tesla",
-        "title": "Software Engineering, People Systems",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "terms": [
-            "Fall 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "Natoli74",
-        "id": "26e01598-394f-4632-bb4b-e0ad6df2e223",
-        "date_posted": 1777633240,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "date_updated": 1779287317,
         "sponsorship": "Other",
         "active": false,
@@ -27618,7 +27456,7 @@
         "company_name": "NewsBreak",
         "id": "ee5e38e3-bc10-4546-b6de-d39065ac25f1",
         "title": "Research Intern - Agent Reinforcement Learning Training",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -37415,7 +37253,7 @@
         "company_name": "Rippling",
         "id": "0271dfee-afcf-4a95-ad39-156710edc8ce",
         "title": "Machine Learning Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -354986,7 +354824,7 @@
         "company_name": "Eridu AI",
         "id": "f15013ab-bc88-41a1-b7fc-084a31cdfa69",
         "title": "ASIC Architecture Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -366396,7 +366234,7 @@
         "company_name": "ManTech",
         "id": "907ac2b0-1ba3-4cc3-bce0-e61334c9d123",
         "title": "C++ Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -374473,7 +374311,7 @@
         "company_name": "Bank of Montreal",
         "id": "e2826a50-1d95-4c56-9ca3-5e3fe84ffa9d",
         "title": "Business Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -374496,7 +374334,7 @@
         "company_name": "Bank of Montreal",
         "id": "bf9299ac-aa72-49a9-ba23-ac1b89596bed",
         "title": "Agile Center of Excellence Co-op Intern - 4 Months",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -374542,7 +374380,7 @@
         "company_name": "Bank of Montreal",
         "id": "04b4dbd1-b727-40f2-9ac5-7dd5fe47a411",
         "title": "Product Associate Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -375203,7 +375041,7 @@
         "company_name": "Bank of Montreal",
         "id": "8e926a21-4df9-4b2d-b36c-eb60640b6d11",
         "title": "Regulatory Data Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -375226,7 +375064,7 @@
         "company_name": "Bank of Montreal",
         "id": "20121440-8762-49f1-90f5-e7338ce8e83f",
         "title": "Valuation Product Controls Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377339,7 +377177,7 @@
         "company_name": "Bank of Montreal",
         "id": "840df014-b6ce-43ef-8117-21c0c2d793ac",
         "title": "Data Analyst Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377409,7 +377247,7 @@
         "company_name": "Bank of Montreal",
         "id": "6d7c8aff-38bf-47ae-9a8f-d0e59340c82d",
         "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412700,7 +412538,7 @@
         "company_name": "NetraDyne",
         "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
         "title": "AI Research & Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -426131,7 +425969,7 @@
         "company_name": "HCompany",
         "id": "1da11692-f148-4811-84a0-5cc9dae28767",
         "title": "Research Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -442673,5 +442511,333 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CLEAR",
+        "id": "898fe374-8d7c-439a-a8ae-7f501439fcdd",
+        "title": "Conversational AI & Member Experience Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798340581,
+        "date_posted": 1798337873,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "07c5dd9d-1409-49c4-b614-148b14b20a6f",
+        "title": "GIS Intern - Grid Scale Renewables",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798362770,
+        "date_posted": 1798280207,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "38199247-7e32-464c-855d-a7f04cf83905",
+        "title": "AI Governance & Agent Development Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798364366,
+        "date_posted": 1798280178,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "326ab59d-8d31-46c9-a7ce-64c81a4614e0",
+        "title": "Application Integration Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798364162,
+        "date_posted": 1798280214,
+        "url": "https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "31883465-3766-474b-a6f8-fb111d17d6c1",
+        "title": "Performance Analytics Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798364162,
+        "date_posted": 1798280171,
+        "url": "https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "95458288-f6aa-4456-af8c-1e335478c3cb",
+        "title": "Application Development Intern - Grid Scale Renewables GIS",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798367438,
+        "date_posted": 1798280206,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "CLEAR",
+        "id": "878e8e77-b9e5-4039-b2ed-2dca827acb78",
+        "title": "Product Intern - Travel",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798368124,
+        "date_posted": 1798344847,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "CLEAR",
+        "id": "45f4e4b5-073e-443f-bb99-83c390f56bed",
+        "title": "Product Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798368124,
+        "date_posted": 1798344811,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507034",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CLEAR",
+        "id": "25c61361-a832-45f9-85f8-46bfb5d38014",
+        "title": "Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798368124,
+        "date_posted": 1798345035,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "American Industrial Transport",
+        "id": "88ffd4ee-2656-40f0-9bcd-9d7e37b07e72",
+        "title": "Software Development & Quality Assurance Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798368000,
+        "date_posted": 1798367938,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160",
+        "locations": [
+            "St Charles, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Industrial-Transport",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "American Industrial Transport",
+        "id": "2b1ac3f8-c8d7-48a9-aa87-c6865a53c957",
+        "title": "Data & Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798367998,
+        "date_posted": 1798367937,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114",
+        "locations": [
+            "St Charles, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Industrial-Transport",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "8266faa7-d95e-4215-ae59-f05ee2b77d77",
+        "title": "GIS Intern - Grid Scale Renewables",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798366713,
+        "date_posted": 1798280206,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "792204ec-07da-425d-b112-8daf29bdb2ff",
+        "title": "Performance Reporting Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798366355,
+        "date_posted": 1798280189,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "4fe9fdca-ff2d-4c87-a8d4-31510d1fee43",
+        "title": "Data Transformation Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798365061,
+        "date_posted": 1798280213,
+        "url": "https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
