@@ -34210,7 +34210,7 @@
 <td>1mo</td>
 </tr>
 <tr>
-<td><strong><a href="https://simplify.jobs/c/Neros-Technologies?utm_source=GHList&utm_medium=company">Neros Technologies</a></strong></td>
+<td>↳</td>
 <td>Electrical Engineer Intern</td>
 <td>Torrance, CA</td>
 <td>🔒</td>
@@ -35235,13 +35235,6 @@
 <td>↳</td>
 <td>Electromechanical Design Engineering Intern - Summer 2027</td>
 <td>Palo Alto, CA<br>Irvine, CA</td>
-<td>🔒</td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong><a href="https://simplify.jobs/c/GlobalFoundries?utm_source=GHList&utm_medium=company">GlobalFoundries</a></strong></td>
-<td>Tapeout Engineer Intern - Tapeout Operations</td>
-<td>Essex Junction, VT</td>
 <td>🔒</td>
 <td>2mo</td>
 </tr>
